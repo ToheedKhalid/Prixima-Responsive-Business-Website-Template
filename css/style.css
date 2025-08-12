@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Roboto:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: "Barlow", sans-serif;
+    line-height: 1.7;
+    color: #516171;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-weight: 700 !important;
+    color: #092032;
+}
+
+a {
+    color: #092032;
+    transition: all 0.4s ease;
+    text-decoration: none;
+    font-weight: 500;
+}
+section{
+    padding: 80px 0px;
+}
+.bg-cover{
+    background-position: center !important;
+    background-size: cover !important;
+}
+
+.top-nav {
+    background-color: #FE4D29;
+    padding: 5px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top-nav p {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-right: 16px;
+    color: white;
+}
+.top-nav i,
+.top-nav span {
+    vertical-align: middle;
+}
+.social-links a {
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.3);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 2px;
+    color: #ffffff;
+    font-size: 18px;
+    border-radius: 50%;
+    
+}
+.social-links a:hover {
+    background-color: #ffffff;
+    color: #FE4D29;
+}
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active
+{
+    color: #FE4D29;
+}
+/*second original navbar*/
+.navbar-brand{
+    font-weight: 700;
+    font-size: 26px;   
+}
+.btn{
+    padding: 9px 20px !important;
+    font-weight: 500;
+}
+.btn-brand{
+   background-color: #FE4F2B;
+    color: #ffffff;
+}
+.btn-brand:hover{
+    color: #ffffff;
+    background-color: #d63e20;
+}
+/*slider1*/
+.slide1{
+    background: linear-gradient(rgba(9,32,50,0.4),rgba(9,32,50,0.4)), url("/img/bg_banner1.jpg");
+}
+.slide2{
+    background: linear-gradient(rgba(9,32,50,0.4),rgba(9,32,50,0.4)), url("/img/bg_banner2.jpg");
+}
+.owl-prev,.owl-next{
+    position: absolute;
+    top: 50%;
+    width: 60px !important;
+    height: 60px !important;
+    display: grid;
+    place-items: center;
+    background-color: rgba(255,255,255,0.2) !important;
+      margin-top: -30px !important;
+    color: white !important;
+    font-weight: 700 !important;
+    font-size: 12px;
+    border-radius: 50% !important;
+}
+.owl-prev{
+    left: 10px;
+}
+.owl-next{
+    right: 10px;
+}
+.owl-prev:hover,.owl-next:hover{
+    background-color: #FE4D29 !important;
+}
+/*ABout*/
+.info-box{
+    display: flex;
+    align-items: center;
+}
+.info-box img{
+    height: 90px;
+    margin-right: 24px;
+}
+.righte img{
+    width: 100%;
+    height: 100%;
+}
+
+/*milestone*/
+#milestone{
+   background: linear-gradient(rgba(255, 77, 41, 0.8),rgba(255, 77, 41, 0.8)), url("/img/bg_banner2.jpg");
+}
+#milestone ,.display-4,#milestone p{
+    color: #fff;
+}
+#milestone ,.display-4{
+    font-weight: 700;
+}
+
+/* Project css */
+
+.project{
+    position: relative;
+}
+.project-slider .owl-next,
+.project-slider .owl-prev{
+    background-color: rgb(255,255,255,0.5) !important;
+}
+.project-slider .owl-next:hover,
+.project-slider .owl-prev:hover{
+    background-color: #Ff4D29;
+}
+/* When the dot is active (current slide) */
+.owl-dots .owl-dot.active span {
+    background-color: #ff4d29 !important;
+}
+
+.project .overlay{
+    background:linear-gradient(to bottom, rgba(9, 32, 50, 0.0), rgba(9, 32, 50, 0.8));
+    position: absolute;
+    width: 100%;
+    height: 240px;
+    bottom: 0;
+    left: 0;
+}
+.project .content{
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    padding: 32px;
+}
+.project h1, .project h6{
+    color: #fff;
+}
+.project h6{
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.project h6::before{
+    content: '';
+    height: 2px;
+    width: 24px;
+    background-color: #Ff4D29;
+    display: inline-block;
+    margin-right: 12px;
+}
+
+/*hover Team Member */
+.team-member{
+    position: relative;
+    overflow: hidden;
+}
+.team-member .overlay{
+    position: absolute;
+    top: -21%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 77, 41, 0.7);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+.team-member .social-links{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    opacity: 0;
+}
+.team-member:hover .overlay{
+    opacity: 1;
+}
+.team-member:hover .social-links{
+    opacity: 1;
+    top: 50%;
+}
+
+/*third carousel*/
+
+#reviews{
+    background: linear-gradient(rgba(9,32,50,0.4),rgba(9,32,50,0.8)), url("/img/bg_banner1.jpg");
+}
+.review{
+    width: 800px;
+    margin: auto;
+}
+.review img{
+    width:85px !important;
+    margin:0  auto;
+}
+.stars {
+  font-size: 22px;       /* Star size */
+  color: orangered;         /* Default star color */
+}
+.stars .half {
+  background: linear-gradient(90deg, orangered 50%, lightgray 50%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.pill{
+    width: 105px !important;
+    text-align: center;
+    padding: 2px 3px;
+    color: white;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+.footer{
+     background: linear-gradient(rgba(9,32,50,0.9),rgba(9,32,50,0.9)), url("/img/bg_banner1.jpg") !important;
+     background-position: center !important;
+     object-fit: cover !important;
+     padding-bottom: 6px !important;
+}
+.footer .social-links a{
+     height: 50px !important;
+     width: 50px !important;
+     margin-right: 10px !important;
+     margin-top: 5px;
+     margin-bottom: 35px;
+}
+
+.form-control:focus{
+    box-shadow: none !important;
+    border-color: #Ff4D29;
+}
+
